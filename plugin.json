@@ -1,0 +1,17 @@
+{
+  "name": "Saaristo",
+  "manufacturer": "Aboa Vibrans",
+  "version": "1.0.0",
+  "format": "vst2",
+  "kind": "instrument",
+  "uid": "Ajsh",
+  "numInputs": 0,
+  "numOutputs": 2,
+  "category": "Synth",
+  "file32": "VST/saaristo-arm32.so",
+  "file64": "VST/saaristo-arm64.so",
+  "description": "West Coast complex-oscillator voice: FM/AM bus, 5-corner wavefolder with polyBLAMP, vactrol low pass gate, binaural Doppler panner, spring tank, random source, 4 function generators per voice, 7-slot matrix, MPE. Mono or 2-6 voices.",
+  "author": "Aboa Vibrans",
+  "url": "",
+  "license": "MIT"
+}

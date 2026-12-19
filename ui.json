@@ -1,0 +1,477 @@
+{
+ "kit": {
+  "theme": "amber"
+ },
+ "pages": [
+  {
+   "name": "VOICE",
+   "controls": [
+    {
+     "param": "Mod Freq",
+     "widget": "knob"
+    },
+    {
+     "param": "FM Index",
+     "widget": "knob"
+    },
+    {
+     "param": "Pitch",
+     "widget": "knob",
+     "polarity": "bipolar"
+    },
+    {
+     "param": "Timbre",
+     "widget": "knob"
+    },
+    {
+     "param": "Mod Range",
+     "widget": "switch"
+    },
+    {
+     "param": "AM Index",
+     "widget": "knob"
+    },
+    {
+     "param": "Fine",
+     "widget": "knob",
+     "polarity": "bipolar"
+    },
+    {
+     "param": "Symmetry",
+     "widget": "knob",
+     "polarity": "bipolar"
+    },
+    {
+     "param": "Mod Wave",
+     "widget": "switch"
+    },
+    {
+     "param": "Timbre Mod",
+     "widget": "knob"
+    },
+    {
+     "param": "Glide",
+     "widget": "knob"
+    },
+    {
+     "param": "Order",
+     "widget": "knob"
+    },
+    {
+     "param": "Mod Keys",
+     "widget": "switch"
+    },
+    {
+     "param": "Phase Lock",
+     "widget": "switch"
+    },
+    {
+     "param": "Glide Mode",
+     "widget": "switch"
+    },
+    {
+     "param": "Fold LPF",
+     "widget": "switch"
+    }
+   ]
+  },
+  {
+   "name": "GATE",
+   "controls": [
+    {
+     "param": "Decay",
+     "widget": "knob"
+    },
+    {
+     "param": "In1 Source",
+     "widget": "slider",
+     "overlay": "menu"
+    },
+    {
+     "param": "Drive",
+     "widget": "knob"
+    },
+    {
+     "param": "Spring Mix",
+     "widget": "fader",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Colour",
+     "widget": "knob"
+    },
+    {
+     "param": "In1 Level",
+     "widget": "fader",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Room",
+     "widget": "slider",
+     "overlay": "menu"
+    },
+    {
+     "param": "Spring Len",
+     "widget": "knob"
+    },
+    {
+     "param": "Velocity",
+     "widget": "knob"
+    },
+    {
+     "param": "In2 Source",
+     "widget": "slider",
+     "overlay": "menu"
+    },
+    {
+     "param": "Spread",
+     "widget": "knob"
+    },
+    {
+     "param": "Spring Tone",
+     "widget": "knob"
+    },
+    {
+     "param": "Response",
+     "widget": "slider",
+     "overlay": "menu"
+    },
+    {
+     "param": "In2 Level",
+     "widget": "fader",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Level",
+     "widget": "fader",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Spring HPF",
+     "widget": "knob"
+    }
+   ]
+  },
+  {
+   "name": "ENV",
+   "controls": [
+    {
+     "param": "Env A Atk",
+     "widget": "fader",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Env B Atk",
+     "widget": "fader",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Env C Atk",
+     "widget": "fader",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Env D Atk",
+     "widget": "fader",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Env A Dec",
+     "widget": "fader",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Env B Dec",
+     "widget": "fader",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Env C Dec",
+     "widget": "fader",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Env D Dec",
+     "widget": "fader",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Env A Mode",
+     "widget": "switch"
+    },
+    {
+     "param": "Env B Mode",
+     "widget": "switch"
+    },
+    {
+     "param": "Env C Mode",
+     "widget": "switch"
+    },
+    {
+     "param": "Env D Mode",
+     "widget": "switch"
+    },
+    {
+     "param": "Env A Trig",
+     "widget": "slider",
+     "overlay": "menu"
+    },
+    {
+     "param": "Env B Trig",
+     "widget": "slider",
+     "overlay": "menu"
+    },
+    {
+     "param": "Env C Trig",
+     "widget": "slider",
+     "overlay": "menu"
+    },
+    {
+     "param": "Env D Trig",
+     "widget": "slider",
+     "overlay": "menu"
+    }
+   ]
+  },
+  {
+   "name": "MOTION",
+   "controls": [
+    {
+     "param": "Fluct1 Rate",
+     "widget": "knob"
+    },
+    {
+     "param": "Pulse Src",
+     "widget": "switch"
+    },
+    {
+     "param": "Orbit",
+     "widget": "knob"
+    },
+    {
+     "param": "Voices",
+     "widget": "slider",
+     "overlay": "menu"
+    },
+    {
+     "param": "Fluct2 Rate",
+     "widget": "knob"
+    },
+    {
+     "param": "Pulse Rate",
+     "widget": "knob"
+    },
+    {
+     "param": "Orbit Rate",
+     "widget": "knob"
+    },
+    {
+     "param": "Priority",
+     "widget": "switch"
+    },
+    {
+     "param": "Slew",
+     "widget": "knob"
+    },
+    {
+     "param": "Pulse Div",
+     "widget": "slider",
+     "overlay": "menu"
+    },
+    {
+     "param": "Pan X",
+     "widget": "knob",
+     "polarity": "bipolar"
+    },
+    {
+     "param": "Vintage",
+     "widget": "knob"
+    },
+    {
+     "param": "Dist",
+     "widget": "knob",
+     "polarity": "bipolar"
+    },
+    {
+     "param": "States N",
+     "widget": "knob"
+    },
+    {
+     "param": "Pan Y",
+     "widget": "knob"
+    },
+    {
+     "param": "Bend Range",
+     "widget": "knob"
+    }
+   ]
+  },
+  {
+   "name": "MOD 1-4",
+   "controls": [
+    {
+     "param": "M1 Source",
+     "widget": "slider",
+     "overlay": "menu"
+    },
+    {
+     "param": "M2 Source",
+     "widget": "slider",
+     "overlay": "menu"
+    },
+    {
+     "param": "M3 Source",
+     "widget": "slider",
+     "overlay": "menu"
+    },
+    {
+     "param": "M4 Source",
+     "widget": "slider",
+     "overlay": "menu"
+    },
+    {
+     "param": "M1 Dest",
+     "widget": "slider",
+     "overlay": "menu"
+    },
+    {
+     "param": "M2 Dest",
+     "widget": "slider",
+     "overlay": "menu"
+    },
+    {
+     "param": "M3 Dest",
+     "widget": "slider",
+     "overlay": "menu"
+    },
+    {
+     "param": "M4 Dest",
+     "widget": "slider",
+     "overlay": "menu"
+    },
+    {
+     "param": "M1 Depth",
+     "widget": "knob",
+     "polarity": "bipolar"
+    },
+    {
+     "param": "M2 Depth",
+     "widget": "knob",
+     "polarity": "bipolar"
+    },
+    {
+     "param": "M3 Depth",
+     "widget": "knob",
+     "polarity": "bipolar"
+    },
+    {
+     "param": "M4 Depth",
+     "widget": "knob",
+     "polarity": "bipolar"
+    },
+    {
+     "param": "M1 Via",
+     "widget": "slider",
+     "overlay": "menu"
+    },
+    {
+     "param": "M2 Via",
+     "widget": "slider",
+     "overlay": "menu"
+    },
+    {
+     "param": "M3 Via",
+     "widget": "slider",
+     "overlay": "menu"
+    },
+    {
+     "param": "M4 Via",
+     "widget": "slider",
+     "overlay": "menu"
+    }
+   ]
+  },
+  {
+   "name": "MOD 5-7",
+   "controls": [
+    {
+     "param": "M5 Source",
+     "widget": "slider",
+     "overlay": "menu"
+    },
+    {
+     "param": "M6 Source",
+     "widget": "slider",
+     "overlay": "menu"
+    },
+    {
+     "param": "M7 Source",
+     "widget": "slider",
+     "overlay": "menu"
+    },
+    {
+     "param": "Quality",
+     "widget": "switch"
+    },
+    {
+     "param": "M5 Dest",
+     "widget": "slider",
+     "overlay": "menu"
+    },
+    {
+     "param": "M6 Dest",
+     "widget": "slider",
+     "overlay": "menu"
+    },
+    {
+     "param": "M7 Dest",
+     "widget": "slider",
+     "overlay": "menu"
+    },
+    {
+     "param": "MPE",
+     "widget": "switch"
+    },
+    {
+     "param": "M5 Depth",
+     "widget": "knob",
+     "polarity": "bipolar"
+    },
+    {
+     "param": "M6 Depth",
+     "widget": "knob",
+     "polarity": "bipolar"
+    },
+    {
+     "param": "M7 Depth",
+     "widget": "knob",
+     "polarity": "bipolar"
+    },
+    {
+     "param": "Key Follow",
+     "widget": "slider",
+     "overlay": "menu"
+    },
+    {
+     "param": "M5 Via",
+     "widget": "slider",
+     "overlay": "menu"
+    },
+    {
+     "param": "M6 Via",
+     "widget": "slider",
+     "overlay": "menu"
+    },
+    {
+     "param": "M7 Via",
+     "widget": "slider",
+     "overlay": "menu"
+    },
+    {
+     "param": "Wheel>Timbre",
+     "widget": "knob"
+    }
+   ]
+  }
+ ]
+}
