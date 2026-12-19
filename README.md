@@ -6,7 +6,9 @@
 > *and somewhere a spring still trembles with the last wave,*
 > *a lighthouse pulse counting islands no one has named.*
 
-**A West Coast complex-oscillator voice for Akai MPC and Force, by Aboa Vibrans.**
+**A West Coast complex-oscillator voice for Akai MPC and Force**
+
+Vibecoded by a random lazy AI Sloperator. Hooray!
 
 A modulation oscillator bends a principal oscillator through FM, AM and timbre modulation. The result goes through a five-corner wavefolder, a vactrol-style low pass gate with drive, a binaural Doppler panner and a spring tank. Around the voice sit a random-voltage source, four attack/decay function generators per voice and a 7-slot modulation matrix. It plays mono or 2–6 voices, with MPE.
 
